@@ -37,7 +37,9 @@ Offline tests (no ROS, STK or MATLAB needed):
 python -m pytest src/acav/test src/stk_bridge/test -q -p no:cacheprovider
 ```
 
-Run the bridge without STK, on the mock backend:
+Start a standalone bridge smoke run without STK. It publishes the mock
+two-body orbit in free-run mode and needs no MATLAB twin; it does not
+reproduce the ACAV paper results:
 
 ```bash
 ros2 launch stk_bridge stk_bridge_mock.launch.py

@@ -1,15 +1,14 @@
-"""Launch the bridge against the mock backend -- no STK required.
+"""Launch a standalone bridge smoke profile against the mock backend.
 
-This is the fastest path to confirming the ROS-facing half of the bridge
-works: topics, services, actions, tf, and the lockstep loop, all
-exercised against the analytic SSS-1 Kepler model in
-backends/mock_backend.py. If this launch file does not produce a healthy
-`stk/status` topic, the problem is in the bridge, not in STK -- start
-debugging here before pointing anything at a real install.
+No STK, MATLAB twin, or lockstep client is needed. The mock keeps its
+analytic two-body orbit and default attitude for this launch profile;
+free-run advances the bridge without waiting for a twin. This exercises
+ROS telemetry and bridge health, not the ACAV experiment or STK physics.
+Nothing produced by the mock backend is reportable as a paper result.
 
     ros2 launch stk_bridge stk_bridge_mock.launch.py
+    ros2 topic echo /stk/status
     ros2 topic echo /stk/sss_1/state
-    ros2 service call /stk/step_simulation stk_msgs/srv/StepSimulation "{}"
 """
 
 import os
@@ -29,11 +28,14 @@ def generate_launch_description() -> LaunchDescription:
     with open(base_config_path) as handle:
         config = yaml.safe_load(handle)
 
-    # Override only the backend selection and the validation checks that
-    # assume a real STK's exact behaviour.
+    # Use a standalone smoke profile: retain the mock's analytic orbit,
+    # and do not wait for a real-time twin to inject samples or ack steps.
     config["backend"] = {"type": "mock",
                          "mock": {"satellite_name": "SSS-1"}}
     config["scenario"]["scenario_path"] = ""
+    config["scenario"]["realtime_objects"] = []
+    config["time"]["mode"] = "free_run"
+    config["time"]["barrier_participants"] = []
 
     # Write the merged config to a temp file: launch_ros Node parameters
     # take a file path, not an in-memory dict, for the yaml-file form.

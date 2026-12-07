@@ -87,22 +87,30 @@ quaternion order and the attitude command/read-back pairing on this
 install; see [STK notes](bridge/stk_notes.md) for what
 each failure means.
 
-## 7. First run without STK: the mock backend
+## 7. Standalone bridge smoke run without STK
 
 ```powershell
 ros2 launch stk_bridge stk_bridge_mock.launch.py
 ```
 
-In another terminal:
+The mock launch uses an analytic two-body orbit and an identity attitude.
+It runs in free-run mode, so it needs no MATLAB twin or lockstep
+acknowledgements. In a second terminal, source ROS 2 and this workspace
+before echoing the topics:
 
 ```powershell
+cd <path-to>\stk-ros2-bridge
+C:\dev\ros2-windows\local_setup.ps1
+. install\local_setup.ps1
 ros2 topic echo /stk/status
 ros2 topic echo /stk/sss_1/state
 ```
 
 `state: 1` (CONNECTED) on `/stk/status` and periodic `SatelliteState`
-messages mean the ROS side works. The mock backend has no STK physics;
-nothing it produces is reportable.
+messages show that the ROS telemetry path is active. This profile does not
+run the ADCS twin or ACAV campaign and does not reproduce STK's HPOP/access
+results. The mock backend is for software development; its output is not
+reportable as a paper result.
 
 ## 8. Against STK
 
