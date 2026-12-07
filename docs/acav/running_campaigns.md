@@ -100,10 +100,13 @@ captures, free-run: startup_gate.json, free_run_pacing.json,
 twin_substeps.json, twin_loop.csv), plus `campaign.json` and, after
 cleanups, `twin_cleanup.jsonl`.
 
-Measured wall time per automated run ([case study](case_study.md) section 8): lockstep about
-10-11 min, free-run at rtf 1.0 about 15-16 min, free-run at rtf 0.5
-27.3 min (one automated run; `acav/campaign.py`
-`MEASURED_WALL_MIN`).
+Measured campaign-planning wall time per automated run
+([case study](case_study.md) section 8): `summary.json.started_at` to
+`finished_at`, including MATLAB startup, model build, and MATLAB stop.
+Lockstep is about 10-11 min, free-run at rtf 1.0 about 15-16 min, and
+free-run at rtf 0.5 about 27.3 min (`acav/campaign.py`
+`MEASURED_WALL_MIN`). The shorter 6.7-7.4 min E6 interval in the paper is
+measured from the RunRecord timestamps after MATLAB startup/build.
 
 ### 4.1 E1: convention mismatch
 
@@ -184,14 +187,13 @@ only reads the seed folders.
 
 Purpose: what lockstep buys and what free-run costs, with and without a
 seeded wheel fault. One campaign (`build_e3_matrix`): for the no-fault
-cell and each of `<N_FAULT_SEEDS>` seeded faults, lockstep x 2
-(`--repeats-lockstep`), free-run rtf 1.0 x `<N_REPEATS>`, free-run rtf
-0.5 x `<N_REPEATS>` (`--repeats-rtf05`), reference scenario, in that
-order. `plan` prints the run count
-(`E3 runs = (1 + N_FAULT_SEEDS) x (2 lockstep + 2 x N_REPEATS free-run)`
-with the defaults, the per-mode form when either option is given), the
-measured wall time per run kind, the combined E1 + E2 + E3 hours, the resume rule and
-every run's command. The rate and the fault reach each run through
+cell and each of `<N_FAULT_SEEDS>` seeded faults, run lockstep `L` times
+(`--repeats-lockstep`), free-run at rtf 1.0 `R1` times (`--repeats`), and
+free-run at rtf 0.5 `R05` times (`--repeats-rtf05`), in that order. The
+total is `(1 + N_FAULT_SEEDS) x (L + R1 + R05)`. The final study uses
+`N_FAULT_SEEDS=5`, `L=3`, `R1=5`, and `R05=3`, for 66 runs. `plan` prints
+the run count, measured wall time per run kind, combined E1 + E2 + E3
+hours, resume rule, and every run's command. The rate and the fault reach each run through
 `{real_time_factor}`, `{fault_json}` and `{run_config}`, substituted by
 the campaign in Python: nothing changes between blocks and PowerShell's
 quote stripping does not apply.

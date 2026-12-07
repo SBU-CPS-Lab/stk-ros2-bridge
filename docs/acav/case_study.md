@@ -133,8 +133,9 @@ the paper makes no claim about it; seeded scenarios omit it.
 ## 8. Compute budget (measured)
 
 A lockstep step costs about 60 ms on the 2-core deploy host (graphics
-off, operator-started STK). Measured wall time per automated run,
-including MATLAB start and build (the values the plan uses,
+off, operator-started STK). Campaign-planning wall time is measured from
+`summary.json.started_at` to `summary.json.finished_at`; it includes MATLAB
+startup, model build, and MATLAB stop (the values the plan uses,
 `acav/campaign.py` `MEASURED_WALL_MIN`):
 
 | Run kind | Wall time per run |
@@ -143,6 +144,12 @@ including MATLAB start and build (the values the plan uses,
 | Free-run, rtf 1.0 | 15.3-16.2 min |
 | Free-run, rtf 0.5 | 27.3 min (one run, automated twin) |
 | Free-run, rtf 0.5 | 37.6 min (one run, manual twin) |
+
+The E6 paper interval uses different timestamps:
+`RunRecord.provenance.started_utc` to `finished_utc`. Across the five final
+E6 records this interval is 6.7–7.4 min; it starts after MATLAB has started
+and built the model. The corresponding full E6 run summaries span 9.8–10.7
+min. These values describe different timing boundaries.
 
 Commitments: the scenario is one 12-minute window, not a full orbit;
 E6 reports the measured latency; no reported number comes from the mock
@@ -154,7 +161,7 @@ backend (`RunRecord.unreportable_reasons`).
 |---|---|---|
 | **E1** | What does an interface-convention mismatch do, and is it caught? | Lockstep, per repeat: a control and six mismatch types (below), each guard-on; frame_pairing also guard-ablated. Run count: `<N_REPEATS>` x (1 + 2 + 5). |
 | **E2** | Does kinematic planning over-promise? | Kinematic against dynamics-aware scheduling on the same targets, lockstep, on the reference scenario and on seeded scenarios. Capture rate, coverage rate, over-promise gap, outcome breakdown. **Headline.** |
-| **E3** | What does lockstep buy, and what does free-run cost? | One matrix: execution mode (lockstep; free-run at rtf 1.0 and 0.5) x fault (none, `<N_FAULT_SEEDS>` seeded wheel faults) x repeats (lockstep 2, free-run `<N_REPEATS>`), `(1 + N_FAULT_SEEDS) x (2 + 2 N_REPEATS)` runs. Lockstep replay: each fault cell's two lockstep runs must share one signature (**deterministic fault replay**); free-run: the spread of outcomes, saturation events and signatures. |
+| **E3** | What does lockstep buy, and what does free-run cost? | Six fault conditions (none and five seeded wheel faults), each with 3 lockstep runs, 5 free-run runs at rtf 1.0, and 3 at rtf 0.5: 66 runs total. Lockstep replay: the three runs in each fault cell share one signature (**deterministic fault replay**); free-run: the spread of outcomes, saturation events and signatures. |
 | **E6** | What does it cost? | Repeated identical lockstep runs: per-step sense, actuate and barrier-wait times, achieved step rate. Graphics off, no CPU sampler, operator-started STK. |
 
 **E1 mismatch types** (`acav/campaign.py` `E1_MISMATCH_TYPES`; the five
