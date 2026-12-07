@@ -1,0 +1,28 @@
+{
+  "experiment": "E6",
+  "records": 5,
+  "unreportable": [],
+  "unreportable_reasons": {},
+  "code_versions": {
+    "versions": {
+      "db7cfb65cf201043eb67295c72f649b5743a7eec": [
+        "E6-dynamics_aware-lockstep-seed0",
+        "E6-dynamics_aware-lockstep-seed1",
+        "E6-dynamics_aware-lockstep-seed2",
+        "E6-dynamics_aware-lockstep-seed3",
+        "E6-dynamics_aware-lockstep-seed4"
+      ]
+    },
+    "attributable": true
+  },
+  "latency": {
+    "runs": 5,
+    "excluded_unreportable": 0,
+    "mean_step_latency_ms": 57.65065254358766,
+    "mean_sense_latency_ms": 32.813418891541744,
+    "mean_actuate_latency_ms": 8.45724272377322,
+    "mean_barrier_wait_ms": 13.86714771796876
+  },
+  "claim_holds": true,
+  "claim": "measured sense/actuate/barrier-wait breakdown from reportable runs only"
+}

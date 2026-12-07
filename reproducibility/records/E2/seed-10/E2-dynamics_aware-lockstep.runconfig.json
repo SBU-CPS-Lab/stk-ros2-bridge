@@ -1,0 +1,11 @@
+{
+  "run_id": "E2-dynamics_aware-lockstep",
+  "gains": {},
+  "fault": null,
+  "experiment": "E2",
+  "attitude_provider": "",
+  "e1_mismatch": "",
+  "code_version": "91f36b9d964512fa9c88568fe01bcdf790096005",
+  "execution_mode": "lockstep",
+  "attitude_mismatch_policy": "strict"
+}

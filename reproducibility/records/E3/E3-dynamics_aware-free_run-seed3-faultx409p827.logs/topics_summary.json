@@ -1,0 +1,10 @@
+{
+  "received_messages": {
+    "/stk/status": 789,
+    "/stk/cmd/attitude": 6059,
+    "/acav/twin_status": 6059,
+    "/stk/sss_1/attitude": 6126,
+    "/stk/sss_1/angular_rate": 6126
+  },
+  "error": null
+}

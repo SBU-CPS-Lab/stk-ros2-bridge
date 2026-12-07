@@ -1,0 +1,18 @@
+{
+  "run_id": "E3-dynamics_aware-free_run-seed0-faultx426p701",
+  "gains": {},
+  "fault": {
+    "axis": 0,
+    "axis_name": "x",
+    "at_s": 426.701,
+    "health": 0.0,
+    "seed": 3,
+    "kind": "saturation"
+  },
+  "experiment": "E3",
+  "attitude_provider": "",
+  "e1_mismatch": "",
+  "code_version": "db7cfb65cf201043eb67295c72f649b5743a7eec",
+  "execution_mode": "free_run",
+  "attitude_mismatch_policy": "strict"
+}

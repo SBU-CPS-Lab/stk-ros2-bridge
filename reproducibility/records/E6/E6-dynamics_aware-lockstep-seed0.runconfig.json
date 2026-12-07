@@ -1,0 +1,11 @@
+{
+  "run_id": "E6-dynamics_aware-lockstep-seed0",
+  "gains": {},
+  "fault": null,
+  "experiment": "E6",
+  "attitude_provider": "",
+  "e1_mismatch": "",
+  "code_version": "db7cfb65cf201043eb67295c72f649b5743a7eec",
+  "execution_mode": "lockstep",
+  "attitude_mismatch_policy": "strict"
+}

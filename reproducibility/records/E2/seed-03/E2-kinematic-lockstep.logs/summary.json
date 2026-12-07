@@ -1,0 +1,393 @@
+{
+  "run_id": "E2-kinematic-lockstep",
+  "experiment": "E2",
+  "code_version": "91f36b9d964512fa9c88568fe01bcdf790096005",
+  "execution_mode": "lockstep",
+  "diagnostic_label": "",
+  "started_at": "2026-10-19T13:34:06",
+  "steps": [
+    {
+      "step": "scenario",
+      "ok": true,
+      "detail": "[REDACTED_LOCAL_PATH] (seed 3); the twin's sections match the reference"
+    },
+    {
+      "step": "idle_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "bridge_connected",
+      "ok": true,
+      "detail": "com"
+    },
+    {
+      "step": "stk_process",
+      "ok": true,
+      "detail": "STK Desktop pid 10540, started 2026-10-19T12:10:41 by explorer.exe: operator-started"
+    },
+    {
+      "step": "stk_graphics",
+      "ok": true,
+      "detail": "off (2D windows 0, 3D windows 0, main window minimized, visible True)"
+    },
+    {
+      "step": "twin_leftovers",
+      "ok": true,
+      "detail": "before launch: none"
+    },
+    {
+      "step": "twin_launch",
+      "ok": true,
+      "detail": "matlab -batch run_twin_session('[REDACTED_LOCAL_PATH]', '[REDACTED_LOCAL_PATH]') -logfile [REDACTED_LOCAL_PATH]"
+    },
+    {
+      "step": "twin_acking",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "twin_identity",
+      "ok": true,
+      "detail": "v3 ae37404541a26a7595dd08ac06e8926270367c53b2b5d969355ff0ec7808dc9a b731c9dc8a1dc5c0 b731c9dc8a1dc5c0 100Hz"
+    },
+    {
+      "step": "scheduler_exit",
+      "ok": true,
+      "detail": "returncode=0"
+    },
+    {
+      "step": "stk_graphics_end",
+      "ok": true,
+      "detail": "off"
+    },
+    {
+      "step": "matlab_session",
+      "ok": true,
+      "detail": "clean_stop, exit code 0"
+    },
+    {
+      "step": "topic_capture",
+      "ok": true,
+      "detail": "files saved"
+    }
+  ],
+  "errors": null,
+  "console_quickedit": "already off",
+  "run_config": "[REDACTED_LOCAL_PATH]",
+  "run_config_run_id_verified": true,
+  "scenario": {
+    "path": "[REDACTED_LOCAL_PATH]",
+    "sha256": "7471d7aafc10d0ada1562210cdd895c73c76c1e69e3da7c53fa8b2df8779db6d",
+    "seed": 3,
+    "generator_version": "2"
+  },
+  "real_time_factor": 1.0,
+  "equivalence_diagnostic": false,
+  "sensing_mode": "combined_attitude_rate",
+  "orbit_batch_samples": 100,
+  "bridge_startup": {
+    "started_at": "2026-10-19T13:34:12.057",
+    "finished": true,
+    "outcome": "connected",
+    "error": "",
+    "current": "",
+    "current_since": "",
+    "last_phase": "interfaces",
+    "phases": [
+      {
+        "phase": "connect",
+        "started_at": "2026-10-19T13:34:12.233",
+        "ended_at": "2026-10-19T13:34:13.712",
+        "s": 1.468,
+        "ok": true
+      },
+      {
+        "phase": "capabilities",
+        "started_at": "2026-10-19T13:34:13.714",
+        "ended_at": "2026-10-19T13:34:13.717",
+        "s": 0.0,
+        "ok": true
+      },
+      {
+        "phase": "open_scenario",
+        "started_at": "2026-10-19T13:34:13.72",
+        "ended_at": "2026-10-19T13:34:13.742",
+        "s": 0.016,
+        "ok": true
+      },
+      {
+        "phase": "epoch",
+        "started_at": "2026-10-19T13:34:13.744",
+        "ended_at": "2026-10-19T13:34:13.773",
+        "s": 0.031,
+        "ok": true
+      },
+      {
+        "phase": "objects",
+        "started_at": "2026-10-19T13:34:13.775",
+        "ended_at": "2026-10-19T13:34:14.391",
+        "s": 0.625,
+        "ok": true
+      },
+      {
+        "phase": "frames",
+        "started_at": "2026-10-19T13:34:14.393",
+        "ended_at": "2026-10-19T13:34:35.275",
+        "s": 20.875,
+        "ok": true
+      },
+      {
+        "phase": "validation/setup_object",
+        "started_at": "2026-10-19T13:34:35.281",
+        "ended_at": "2026-10-19T13:34:36.134",
+        "s": 0.844,
+        "ok": true
+      },
+      {
+        "phase": "validation/ephemeris_present",
+        "started_at": "2026-10-19T13:34:36.137",
+        "ended_at": "2026-10-19T13:34:36.202",
+        "s": 0.062,
+        "ok": true
+      },
+      {
+        "phase": "validation/data_provider_returns_data",
+        "started_at": "2026-10-19T13:34:36.206",
+        "ended_at": "2026-10-19T13:34:36.33",
+        "s": 0.125,
+        "ok": true
+      },
+      {
+        "phase": "validation/distance_is_metres",
+        "started_at": "2026-10-19T13:34:36.333",
+        "ended_at": "2026-10-19T13:34:36.371",
+        "s": 0.047,
+        "ok": true
+      },
+      {
+        "phase": "validation/geodetic_angles_are_radians",
+        "started_at": "2026-10-19T13:34:36.373",
+        "ended_at": "2026-10-19T13:34:36.565",
+        "s": 0.188,
+        "ok": true
+      },
+      {
+        "phase": "validation/realtime_attitude_available",
+        "started_at": "2026-10-19T13:34:36.568",
+        "ended_at": "2026-10-19T13:34:36.601",
+        "s": 0.031,
+        "ok": true
+      },
+      {
+        "phase": "validation/quaternion_ordering",
+        "started_at": "2026-10-19T13:34:36.605",
+        "ended_at": "2026-10-19T13:34:36.748",
+        "s": 0.14,
+        "ok": true
+      },
+      {
+        "phase": "validation/angular_rate_scale",
+        "started_at": "2026-10-19T13:34:36.75",
+        "ended_at": "2026-10-19T13:34:57.445",
+        "s": 20.688,
+        "ok": true
+      },
+      {
+        "phase": "validation/monotonicity_enforced",
+        "started_at": "2026-10-19T13:34:57.448",
+        "ended_at": "2026-10-19T13:34:57.479",
+        "s": 0.031,
+        "ok": true
+      },
+      {
+        "phase": "validation/attitude_history_clears",
+        "started_at": "2026-10-19T13:34:57.481",
+        "ended_at": "2026-10-19T13:34:57.519",
+        "s": 0.031,
+        "ok": true
+      },
+      {
+        "phase": "validation/teardown_object",
+        "started_at": "2026-10-19T13:34:57.521",
+        "ended_at": "2026-10-19T13:34:57.913",
+        "s": 0.39,
+        "ok": true
+      },
+      {
+        "phase": "validation",
+        "started_at": "2026-10-19T13:34:35.279",
+        "ended_at": "2026-10-19T13:34:57.916",
+        "s": 22.625,
+        "ok": true
+      },
+      {
+        "phase": "realtime_objects",
+        "started_at": "2026-10-19T13:34:57.92",
+        "ended_at": "2026-10-19T13:34:58.53",
+        "s": 0.609,
+        "ok": true
+      },
+      {
+        "phase": "sensing",
+        "started_at": "2026-10-19T13:34:58.534",
+        "ended_at": "2026-10-19T13:34:58.576",
+        "s": 0.047,
+        "ok": true
+      },
+      {
+        "phase": "interfaces",
+        "started_at": "2026-10-19T13:34:58.58",
+        "ended_at": "2026-10-19T13:34:59.403",
+        "s": 0.828,
+        "ok": true
+      }
+    ]
+  },
+  "bridge_last_phase": "interfaces",
+  "bridge_phase_durations": {
+    "connect": 1.468,
+    "capabilities": 0.0,
+    "open_scenario": 0.016,
+    "epoch": 0.031,
+    "objects": 0.625,
+    "frames": 20.875,
+    "validation/setup_object": 0.844,
+    "validation/ephemeris_present": 0.062,
+    "validation/data_provider_returns_data": 0.125,
+    "validation/distance_is_metres": 0.047,
+    "validation/geodetic_angles_are_radians": 0.188,
+    "validation/realtime_attitude_available": 0.031,
+    "validation/quaternion_ordering": 0.14,
+    "validation/angular_rate_scale": 20.688,
+    "validation/monotonicity_enforced": 0.031,
+    "validation/attitude_history_clears": 0.031,
+    "validation/teardown_object": 0.39,
+    "validation": 22.625,
+    "realtime_objects": 0.609,
+    "sensing": 0.047,
+    "interfaces": 0.828
+  },
+  "bridge_connect_s": 49.0,
+  "bridge_exit_code": null,
+  "stk_process": {
+    "pid": 10540,
+    "parent_pid": 6704,
+    "parent_name": "explorer.exe",
+    "command_line": "\"C:\\Program Files\\AGI\\STK 12\\bin\\AgUiApplication.exe\" /pers \"STK\"",
+    "started_at": "2026-10-19T12:10:41",
+    "uptime_s": 5059.2,
+    "started_by": "operator"
+  },
+  "allow_com_started_stk": false,
+  "graphics_mode_required": "off",
+  "graphics_startup": {
+    "windows_2d": 0,
+    "windows_3d": 0,
+    "main_window": "minimized",
+    "visible": true,
+    "mode": "off",
+    "step": 0
+  },
+  "twin_launch": "matlab-batch",
+  "twin_ack_timeout_s": 252.6,
+  "leftover_twin_processes": null,
+  "twin_ack_wait": {
+    "stopped": "acked",
+    "exit_code": null,
+    "waited_s": 111.7,
+    "timeout_s": 252.6
+  },
+  "twin_identity": "v3 ae37404541a26a7595dd08ac06e8926270367c53b2b5d969355ff0ec7808dc9a b731c9dc8a1dc5c0 b731c9dc8a1dc5c0 100Hz",
+  "twin_identity_problems": null,
+  "graphics_mode": "off",
+  "graphics_samples": [
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 1000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 2000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 3000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 4000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 5000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 6000
+    },
+    {
+      "windows_2d": 0,
+      "windows_3d": 0,
+      "main_window": "minimized",
+      "visible": true,
+      "mode": "off",
+      "step": 7000
+    }
+  ],
+  "graphics_end": {
+    "windows_2d": 0,
+    "windows_3d": 0,
+    "main_window": "minimized",
+    "visible": true,
+    "mode": "off",
+    "step": 7200
+  },
+  "matlab_session_result": {
+    "how": "clean_stop",
+    "exit_code": 0,
+    "detail": "",
+    "pid": 16332
+  },
+  "matlab_session": {
+    "matlab_version": "23.2.0.2485118 (R2023b) Update 6",
+    "release": "2023b",
+    "pid": 4100,
+    "run_config": "[REDACTED_LOCAL_PATH]",
+    "started_at": "2026-10-19T13:35:15.428",
+    "built_at": "2026-10-19T13:36:38.105",
+    "running_at": "2026-10-19T13:36:52.534",
+    "stop_requested_at": "2026-10-19T13:44:57.493",
+    "stopped_at": "2026-10-19T13:44:58.335",
+    "exit": "clean_stop",
+    "error": "",
+    "simulink_diagnostics": ""
+  },
+  "matlab_version": "23.2.0.2485118 (R2023b) Update 6",
+  "finished_at": "2026-10-19T13:45:14",
+  "output_exists": true
+}

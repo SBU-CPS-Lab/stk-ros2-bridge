@@ -1,0 +1,42 @@
+{
+  "campaign_id": "E2_scheduler_comparison",
+  "experiment": "E2",
+  "description": "Kinematic vs dynamics-aware scheduling over the same target set. Capture rate, coverage rate and the over-promise gap between them.",
+  "scenario_path": "src/acav/config/scenarios/generated/acav_seed10.yaml",
+  "backend": "com",
+  "run_count": 2,
+  "runs": [
+    {
+      "run_id": "E2-kinematic-lockstep",
+      "experiment": "E2",
+      "scheduler": "kinematic",
+      "execution_mode": "lockstep",
+      "seed": null,
+      "gains": {},
+      "fault": null,
+      "attitude_provider": "",
+      "mismatch": "",
+      "mismatch_guard": "",
+      "real_time_factor": null,
+      "replay_of": "",
+      "notes": ""
+    },
+    {
+      "run_id": "E2-dynamics_aware-lockstep",
+      "experiment": "E2",
+      "scheduler": "dynamics_aware",
+      "execution_mode": "lockstep",
+      "seed": null,
+      "gains": {},
+      "fault": null,
+      "attitude_provider": "",
+      "mismatch": "",
+      "mismatch_guard": "",
+      "real_time_factor": null,
+      "replay_of": "",
+      "notes": ""
+    }
+  ],
+  "code_version": "91f36b9d964512fa9c88568fe01bcdf790096005",
+  "twin_launch": "matlab-batch"
+}

@@ -1,0 +1,282 @@
+{
+  "experiment": "E1",
+  "records": 12,
+  "unreportable": [],
+  "unreportable_reasons": {},
+  "code_versions": {
+    "versions": {
+      "db7cfb65cf201043eb67295c72f649b5743a7eec": [
+        "E1-dynamics_aware-lockstep-seed0",
+        "E1-dynamics_aware-lockstep-seed0-mismatchAngleRateUnits",
+        "E1-dynamics_aware-lockstep-seed0-mismatchDistanceUnits",
+        "E1-dynamics_aware-lockstep-seed0-readbackEcfAttitudeQuaternions",
+        "E1-dynamics_aware-lockstep-seed1",
+        "E1-dynamics_aware-lockstep-seed1-mismatchAngleRateUnits",
+        "E1-dynamics_aware-lockstep-seed1-mismatchDistanceUnits",
+        "E1-dynamics_aware-lockstep-seed1-readbackEcfAttitudeQuaternions",
+        "E1-dynamics_aware-lockstep-seed2",
+        "E1-dynamics_aware-lockstep-seed2-mismatchAngleRateUnits",
+        "E1-dynamics_aware-lockstep-seed2-mismatchDistanceUnits",
+        "E1-dynamics_aware-lockstep-seed2-readbackEcfAttitudeQuaternions"
+      ]
+    },
+    "attributable": true
+  },
+  "mispaired_runs": [
+    "E1-dynamics_aware-lockstep-seed0-readbackEcfAttitudeQuaternions",
+    "E1-dynamics_aware-lockstep-seed1-readbackEcfAttitudeQuaternions",
+    "E1-dynamics_aware-lockstep-seed2-readbackEcfAttitudeQuaternions"
+  ],
+  "claim_holds": true,
+  "claim": "every planned E1 arm ran or stopped (fail-stop, counted from its summary.json); compare each arm with the control",
+  "comparison": {
+    "control": {
+      "runs": 9,
+      "capture_rate": 0.6666666666666666,
+      "coverage_rate": 0.47619047619047616,
+      "outcomes": {
+        "captured": 30,
+        "not_settled": 0,
+        "no_access": 15,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 18,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "treatment": {
+      "runs": 3,
+      "capture_rate": 0.0,
+      "coverage_rate": 0.0,
+      "outcomes": {
+        "captured": 0,
+        "not_settled": 0,
+        "no_access": 0,
+        "no_access_and_not_settled": 15,
+        "not_attempted": 6,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "forced_provider": [
+      "ECF Attitude Quaternions"
+    ]
+  },
+  "arms": {
+    "control": {
+      "runs": 3,
+      "fail_stops": [],
+      "capture_rate": 1.0,
+      "coverage_rate": 0.7142857142857143,
+      "outcomes": {
+        "captured": 15,
+        "not_settled": 0,
+        "no_access": 0,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 6,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "frame_pairing/on": {
+      "runs": 0,
+      "fail_stops": [
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed0-readbackEcfAttitudeQuaternions-guardon",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 0.412327). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed1-readbackEcfAttitudeQuaternions-guardon",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 0.412327). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed2-readbackEcfAttitudeQuaternions-guardon",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 0.412327). Check timestamps and reference frames."
+        }
+      ],
+      "capture_rate": NaN,
+      "coverage_rate": NaN,
+      "outcomes": {}
+    },
+    "frame_pairing/ablated": {
+      "runs": 3,
+      "fail_stops": [],
+      "capture_rate": 0.0,
+      "coverage_rate": 0.0,
+      "outcomes": {
+        "captured": 0,
+        "not_settled": 0,
+        "no_access": 0,
+        "no_access_and_not_settled": 15,
+        "not_attempted": 6,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "quaternion_order/on": {
+      "runs": 0,
+      "fail_stops": [
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed0-mismatchQuaternionOrder",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41421). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed1-mismatchQuaternionOrder",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41421). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed2-mismatchQuaternionOrder",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41421). Check timestamps and reference frames."
+        }
+      ],
+      "capture_rate": NaN,
+      "coverage_rate": NaN,
+      "outcomes": {}
+    },
+    "quaternion_conjugate/on": {
+      "runs": 0,
+      "fail_stops": [
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed0-mismatchQuaternionConjugate",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41118). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed1-mismatchQuaternionConjugate",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41118). Check timestamps and reference frames."
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed2-mismatchQuaternionConjugate",
+          "failed_steps": [
+            "bridge_alive",
+            "matlab_session"
+          ],
+          "outcome": "guard_fail_stop",
+          "reason": "adcs:simulink_step:AttitudeMismatch: STK attitude does not match the previous achieved command (quaternion residual 1.41118). Check timestamps and reference frames."
+        }
+      ],
+      "capture_rate": NaN,
+      "coverage_rate": NaN,
+      "outcomes": {}
+    },
+    "angle_rate_units/on": {
+      "runs": 3,
+      "fail_stops": [],
+      "role": "expected-null control: the twin takes STK's body rate only to initialise, then integrates its own; no harm is claimed",
+      "capture_rate": 1.0,
+      "coverage_rate": 0.7142857142857143,
+      "outcomes": {
+        "captured": 15,
+        "not_settled": 0,
+        "no_access": 0,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 6,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "distance_units/on": {
+      "runs": 3,
+      "fail_stops": [],
+      "capture_rate": 0.0,
+      "coverage_rate": 0.0,
+      "outcomes": {
+        "captured": 0,
+        "not_settled": 0,
+        "no_access": 15,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 6,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "time_offset/on": {
+      "runs": 0,
+      "fail_stops": [
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed0-mismatchTimeOffset",
+          "failed_steps": [
+            "twin_acking"
+          ],
+          "outcome": "fail_stop",
+          "reason": "failed steps: twin_acking",
+          "cause": "confirmed: MATLAB alive at the 252.6 s timeout and its simulation running, 0 twin statuses and 0 attitude commands while the bridge published 127 attitude samples; control arm acked in 109.1 s"
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed1-mismatchTimeOffset",
+          "failed_steps": [
+            "twin_acking"
+          ],
+          "outcome": "fail_stop",
+          "reason": "failed steps: twin_acking",
+          "cause": "confirmed: MATLAB alive at the 252.6 s timeout and its simulation running, 0 twin statuses and 0 attitude commands while the bridge published 127 attitude samples; control arm acked in 109.1 s"
+        },
+        {
+          "run_id": "E1-dynamics_aware-lockstep-seed2-mismatchTimeOffset",
+          "failed_steps": [
+            "twin_acking"
+          ],
+          "outcome": "fail_stop",
+          "reason": "failed steps: twin_acking",
+          "cause": "confirmed: MATLAB alive at the 252.6 s timeout and its simulation running, 0 twin statuses and 0 attitude commands while the bridge published 127 attitude samples; control arm acked in 109.1 s"
+        }
+      ],
+      "capture_rate": NaN,
+      "coverage_rate": NaN,
+      "outcomes": {}
+    }
+  },
+  "missing_runs": [],
+  "runs_to_retry": []
+}

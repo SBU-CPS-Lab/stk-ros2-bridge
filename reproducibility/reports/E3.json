@@ -1,0 +1,372 @@
+{
+  "experiment": "E3",
+  "records": 66,
+  "unreportable": [],
+  "unreportable_reasons": {},
+  "code_versions": {
+    "versions": {
+      "db7cfb65cf201043eb67295c72f649b5743a7eec": [
+        "E3-dynamics_aware-free_run-seed0",
+        "E3-dynamics_aware-free_run-seed0-faultx218p375",
+        "E3-dynamics_aware-free_run-seed0-faultx409p827",
+        "E3-dynamics_aware-free_run-seed0-faultx426p701",
+        "E3-dynamics_aware-free_run-seed0-faultx65p941",
+        "E3-dynamics_aware-free_run-seed0-faulty545p727",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5-faultx218p375",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5-faultx409p827",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5-faultx426p701",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5-faultx65p941",
+        "E3-dynamics_aware-free_run-seed0-rtf0p5-faulty545p727",
+        "E3-dynamics_aware-free_run-seed1",
+        "E3-dynamics_aware-free_run-seed1-faultx218p375",
+        "E3-dynamics_aware-free_run-seed1-faultx409p827",
+        "E3-dynamics_aware-free_run-seed1-faultx426p701",
+        "E3-dynamics_aware-free_run-seed1-faultx65p941",
+        "E3-dynamics_aware-free_run-seed1-faulty545p727",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5-faultx218p375",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5-faultx409p827",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5-faultx426p701",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5-faultx65p941",
+        "E3-dynamics_aware-free_run-seed1-rtf0p5-faulty545p727",
+        "E3-dynamics_aware-free_run-seed2",
+        "E3-dynamics_aware-free_run-seed2-faultx218p375",
+        "E3-dynamics_aware-free_run-seed2-faultx409p827",
+        "E3-dynamics_aware-free_run-seed2-faultx426p701",
+        "E3-dynamics_aware-free_run-seed2-faultx65p941",
+        "E3-dynamics_aware-free_run-seed2-faulty545p727",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5-faultx218p375",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5-faultx409p827",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5-faultx426p701",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5-faultx65p941",
+        "E3-dynamics_aware-free_run-seed2-rtf0p5-faulty545p727",
+        "E3-dynamics_aware-free_run-seed3",
+        "E3-dynamics_aware-free_run-seed3-faultx218p375",
+        "E3-dynamics_aware-free_run-seed3-faultx409p827",
+        "E3-dynamics_aware-free_run-seed3-faultx426p701",
+        "E3-dynamics_aware-free_run-seed3-faultx65p941",
+        "E3-dynamics_aware-free_run-seed3-faulty545p727",
+        "E3-dynamics_aware-free_run-seed4",
+        "E3-dynamics_aware-free_run-seed4-faultx218p375",
+        "E3-dynamics_aware-free_run-seed4-faultx409p827",
+        "E3-dynamics_aware-free_run-seed4-faultx426p701",
+        "E3-dynamics_aware-free_run-seed4-faultx65p941",
+        "E3-dynamics_aware-free_run-seed4-faulty545p727",
+        "E3-dynamics_aware-lockstep-seed0",
+        "E3-dynamics_aware-lockstep-seed0-faultx218p375",
+        "E3-dynamics_aware-lockstep-seed0-faultx409p827",
+        "E3-dynamics_aware-lockstep-seed0-faultx426p701",
+        "E3-dynamics_aware-lockstep-seed0-faultx65p941",
+        "E3-dynamics_aware-lockstep-seed0-faulty545p727",
+        "E3-dynamics_aware-lockstep-seed1",
+        "E3-dynamics_aware-lockstep-seed1-faultx218p375",
+        "E3-dynamics_aware-lockstep-seed1-faultx409p827",
+        "E3-dynamics_aware-lockstep-seed1-faultx426p701",
+        "E3-dynamics_aware-lockstep-seed1-faultx65p941",
+        "E3-dynamics_aware-lockstep-seed1-faulty545p727",
+        "E3-dynamics_aware-lockstep-seed2",
+        "E3-dynamics_aware-lockstep-seed2-faultx218p375",
+        "E3-dynamics_aware-lockstep-seed2-faultx409p827",
+        "E3-dynamics_aware-lockstep-seed2-faultx426p701",
+        "E3-dynamics_aware-lockstep-seed2-faultx65p941",
+        "E3-dynamics_aware-lockstep-seed2-faulty545p727"
+      ]
+    },
+    "attributable": true
+  },
+  "determinism": {
+    "free_run": {
+      "runs": 48,
+      "distinct_signatures": 48,
+      "deterministic": false,
+      "capture_count_min": 1,
+      "capture_count_max": 5,
+      "pointing_error_stdev_deg": 13.95836278616802,
+      "signatures": [
+        "T1:captured:0.001435231:0.003489795|T2:captured:0.001393487:0.003246504|T3:captured:0.113335609:0.315855885|T4:captured:0.001678646:0.002985111|T5:not_attempted:nan:nan|T6:captured:0.002010731:0.003064302|T7:not_attempted:nan:nan|momentum:[0.516210378, 1.0, 0.076349689]|saturations:4|safe:True",
+        "T1:captured:0.001492603:0.003487281|T2:captured:0.001437998:0.003128921|T3:captured:0.113728085:0.316005979|T4:captured:0.001358257:0.003079487|T5:not_attempted:nan:nan|T6:captured:0.001262317:0.002865880|T7:not_attempted:nan:nan|momentum:[0.516209187, 0.502211022, 0.076377533]|saturations:3|safe:False",
+        "T1:captured:0.001506124:0.003450813|T2:safe_mode:28.405583208:28.405583208|T3:safe_mode:13.521791112:13.521791112|T4:safe_mode:27.721895664:27.721895664|T5:not_attempted:nan:nan|T6:safe_mode:37.996082986:37.996082986|T7:not_attempted:nan:nan|momentum:[0.99, 0.372161457, 0.029825289]|saturations:1|safe:True",
+        "T1:captured:0.001549193:0.003396553|T2:captured:0.002175344:0.002806732|T3:captured:0.113631903:0.316113039|T4:captured:0.001598375:0.003043746|T5:not_attempted:nan:nan|T6:captured:0.001671313:0.002866709|T7:not_attempted:nan:nan|momentum:[0.516147155, 0.50252709, 0.076239884]|saturations:3|safe:False",
+        "T1:captured:0.001570051:0.003361807|T2:safe_mode:28.403240356:28.403240356|T3:safe_mode:13.386596850:13.386596850|T4:safe_mode:27.723047026:27.723047026|T5:not_attempted:nan:nan|T6:safe_mode:37.994021746:37.994021746|T7:not_attempted:nan:nan|momentum:[0.99, 0.372086976, 0.029911252]|saturations:1|safe:True",
+        "T1:captured:0.001571014:0.003467734|T2:captured:0.001694838:0.003202761|T3:captured:0.113201057:0.315735103|T4:captured:0.002119705:0.002780802|T5:not_attempted:nan:nan|T6:captured:0.002127746:0.002888838|T7:not_attempted:nan:nan|momentum:[0.992960138, 0.502228696, 0.076367881]|saturations:3|safe:True",
+        "T1:captured:0.001585399:0.003689733|T2:captured:0.001786246:0.003263984|T3:captured:0.107355025:0.316028019|T4:captured:0.001765475:0.002926029|T5:not_attempted:nan:nan|T6:captured:0.001256020:0.003141784|T7:not_attempted:nan:nan|momentum:[0.992960056, 0.502191048, 0.076346821]|saturations:3|safe:True",
+        "T1:captured:0.001652899:0.003355673|T2:safe_mode:28.427795025:28.427795025|T3:safe_mode:13.516766331:13.516766331|T4:safe_mode:27.723465056:27.723465056|T5:not_attempted:nan:nan|T6:safe_mode:38.051212753:38.051212753|T7:not_attempted:nan:nan|momentum:[0.99, 0.37209031, 0.029917617]|saturations:1|safe:True",
+        "T1:captured:0.001710560:0.003318266|T2:captured:0.001665228:0.003058785|T3:captured:0.113478083:0.316212756|T4:captured:0.001421757:0.002703270|T5:not_attempted:nan:nan|T6:captured:0.001969084:0.002846591|T7:not_attempted:nan:nan|momentum:[1.0, 0.502295911, 0.076285996]|saturations:4|safe:True",
+        "T1:captured:0.001842494:0.003462849|T2:captured:0.001735904:0.003178793|T3:captured:0.113338345:0.315891332|T4:captured:0.001749715:0.002782291|T5:not_attempted:nan:nan|T6:captured:0.001477937:0.002995744|T7:not_attempted:nan:nan|momentum:[0.516203221, 1.0, 0.076357859]|saturations:4|safe:True",
+        "T1:captured:0.001874923:0.003134992|T2:captured:0.001780728:0.002892085|T3:captured:0.107369739:0.332666425|T4:captured:0.001699985:0.002722068|T5:not_attempted:nan:nan|T6:captured:0.002077558:0.002844688|T7:not_attempted:nan:nan|momentum:[1.0, 0.502501597, 0.076226318]|saturations:4|safe:True",
+        "T1:captured:0.001930482:0.003128916|T2:captured:0.001780643:0.002892133|T3:captured:0.120045591:0.316037919|T4:captured:0.001699177:0.002722326|T5:not_attempted:nan:nan|T6:captured:0.001668014:0.002731575|T7:not_attempted:nan:nan|momentum:[0.516217093, 1.0, 0.076173428]|saturations:4|safe:True",
+        "T1:captured:0.001937126:0.003134954|T2:safe_mode:29.230369363:29.230369363|T3:safe_mode:13.615988610:13.615988610|T4:safe_mode:26.418710741:26.418710741|T5:not_attempted:nan:nan|T6:safe_mode:38.286385025:38.286385025|T7:not_attempted:nan:nan|momentum:[0.99, 0.372113195, 0.029894107]|saturations:1|safe:True",
+        "T1:captured:0.001937254:0.003133698|T2:captured:0.001780137:0.002892290|T3:captured:0.113540679:0.316038878|T4:captured:0.001699778:0.002721328|T5:not_attempted:nan:nan|T6:captured:0.001667370:0.002731455|T7:not_attempted:nan:nan|momentum:[0.992960093, 0.502271532, 0.076283759]|saturations:3|safe:True",
+        "T1:captured:0.001937259:0.003134754|T2:captured:0.001780200:0.002892517|T3:captured:0.113539940:0.332664102|T4:safe_mode:23.110792010:23.110792010|T5:not_attempted:nan:nan|T6:safe_mode:57.413085422:57.413085422|T7:not_attempted:nan:nan|momentum:[0.999444583, 0.473408338, 0.057636423]|saturations:1|safe:True",
+        "T1:captured:0.001937288:0.003197813|T2:captured:0.001780722:0.002894305|T3:captured:0.113540522:0.316037971|T4:captured:0.001701322:0.002775456|T5:not_attempted:nan:nan|T6:captured:0.001667651:0.002731577|T7:not_attempted:nan:nan|momentum:[0.99296011, 0.502186065, 0.076371105]|saturations:3|safe:True",
+        "T1:captured:0.001937408:0.003135196|T2:captured:0.001781134:0.002892050|T3:captured:0.120045675:0.316039136|T4:captured:0.001700112:0.002721966|T5:not_attempted:nan:nan|T6:captured:0.001668595:0.002730843|T7:not_attempted:nan:nan|momentum:[1.0, 0.502209572, 0.076367178]|saturations:4|safe:True",
+        "T1:captured:0.001937452:0.003135144|T2:safe_mode:28.400169776:28.400169776|T3:safe_mode:13.516112470:13.516112470|T4:safe_mode:27.723839860:27.723839860|T5:not_attempted:nan:nan|T6:safe_mode:37.990875321:37.990875321|T7:not_attempted:nan:nan|momentum:[0.99, 0.372130628, 0.029914387]|saturations:1|safe:True",
+        "T1:captured:0.001937461:0.003134622|T2:captured:0.001781150:0.002950686|T3:captured:0.113540972:0.332667512|T4:captured:0.001701283:0.002721150|T5:not_attempted:nan:nan|T6:captured:0.001667192:0.002731413|T7:not_attempted:nan:nan|momentum:[0.516063596, 0.502221112, 0.07635448]|saturations:3|safe:False",
+        "T1:captured:0.001937497:0.003134774|T2:captured:0.001780525:0.002892865|T3:captured:0.113541214:0.316039515|T4:captured:0.001699897:0.002721671|T5:not_attempted:nan:nan|T6:captured:0.001667791:0.002788187|T7:not_attempted:nan:nan|momentum:[0.99296011, 0.50222911, 0.076339367]|saturations:3|safe:True",
+        "T1:captured:0.001937576:0.003134925|T2:captured:0.001780149:0.002893045|T3:captured:0.113538450:0.316037240|T4:captured:0.001647168:0.002721263|T5:not_attempted:nan:nan|T6:captured:0.001612570:0.002732166|T7:not_attempted:nan:nan|momentum:[1.0, 0.501693056, 0.076073929]|saturations:4|safe:True",
+        "T1:captured:0.001937589:0.003134903|T2:captured:0.001780184:0.002893378|T3:captured:0.113540916:0.316038551|T4:captured:0.001699686:0.002720970|T5:not_attempted:nan:nan|T6:captured:0.001667653:0.002731748|T7:not_attempted:nan:nan|momentum:[0.516123678, 0.502208722, 0.076368291]|saturations:3|safe:False",
+        "T1:captured:0.001937614:0.003134841|T2:captured:0.001837707:0.003253792|T3:captured:0.107367883:0.316033892|T4:captured:0.001646868:0.002721150|T5:not_attempted:nan:nan|T6:captured:0.001667472:0.002731570|T7:not_attempted:nan:nan|momentum:[0.475513935, 1.0, 0.076210421]|saturations:4|safe:True",
+        "T1:captured:0.001937678:0.003197679|T2:captured:0.001780332:0.002892236|T3:captured:0.113540393:0.316038553|T4:captured:0.001699083:0.002775520|T5:not_attempted:nan:nan|T6:captured:0.001667989:0.002787987|T7:not_attempted:nan:nan|momentum:[1.0, 0.502192816, 0.076386771]|saturations:4|safe:True",
+        "T1:captured:0.001937695:0.003133544|T2:captured:0.001722083:0.002893012|T3:captured:0.119989253:0.332586721|T4:captured:0.001752263:0.002721958|T5:not_attempted:nan:nan|T6:captured:0.001668002:0.002731974|T7:not_attempted:nan:nan|momentum:[0.516056322, 0.502200858, 0.076352055]|saturations:3|safe:False",
+        "T1:captured:0.001937740:0.003135159|T2:captured:0.001779872:0.002892966|T3:captured:0.113540470:0.316038828|T4:captured:0.001699989:0.002721990|T5:not_attempted:nan:nan|T6:captured:0.001667659:0.002732158|T7:not_attempted:nan:nan|momentum:[1.0, 0.502076568, 0.076286692]|saturations:4|safe:True",
+        "T1:captured:0.001937780:0.003135225|T2:captured:0.001780216:0.002893350|T3:captured:0.113541063:0.316037881|T4:captured:0.001706428:0.002885790|T5:not_attempted:nan:nan|T6:captured:0.001666607:0.002787690|T7:not_attempted:nan:nan|momentum:[0.51619459, 1.0, 0.07634652]|saturations:4|safe:True",
+        "T1:captured:0.001937820:0.003197683|T2:safe_mode:28.811765777:28.811765777|T3:safe_mode:13.673957304:13.673957304|T4:safe_mode:27.067714481:27.067714481|T5:not_attempted:nan:nan|T6:safe_mode:38.132846288:38.132846288|T7:not_attempted:nan:nan|momentum:[0.99, 0.372113779, 0.029949489]|saturations:1|safe:True",
+        "T1:captured:0.001937829:0.003135603|T2:captured:0.001779959:0.002892715|T3:captured:0.113539937:0.332665923|T4:captured:0.001700896:0.002721916|T5:not_attempted:nan:nan|T6:captured:0.001667501:0.002731666|T7:not_attempted:nan:nan|momentum:[0.992960117, 0.502268195, 0.076288892]|saturations:3|safe:True",
+        "T1:captured:0.001938021:0.003135232|T2:captured:0.001721637:0.002892496|T3:captured:0.119987627:0.332585154|T4:captured:0.001698921:0.002718232|T5:not_attempted:nan:nan|T6:captured:0.001667875:0.002731886|T7:not_attempted:nan:nan|momentum:[0.516210241, 1.0, 0.076388374]|saturations:4|safe:True",
+        "T1:captured:0.001938188:0.003132752|T2:captured:0.001791762:0.002901568|T3:captured:0.119926633:0.368026298|T4:captured:0.001757693:0.002773310|T5:not_attempted:nan:nan|T6:captured:0.001668196:0.002731412|T7:not_attempted:nan:nan|momentum:[0.516280234, 0.502386219, 0.076116228]|saturations:3|safe:False",
+        "T1:captured:0.001938190:0.003135010|T2:captured:0.001779550:0.002892789|T3:captured:0.113540091:0.316038505|T4:safe_mode:23.111020394:23.111020394|T5:not_attempted:nan:nan|T6:safe_mode:57.363859488:57.363859488|T7:not_attempted:nan:nan|momentum:[0.999444503, 0.473043362, 0.057953502]|saturations:1|safe:True",
+        "T1:captured:0.001938482:0.003134490|T2:captured:0.001779753:0.002892478|T3:captured:0.113540402:0.316039135|T4:safe_mode:23.189728450:23.189728450|T5:not_attempted:nan:nan|T6:safe_mode:57.363869989:57.363869989|T7:not_attempted:nan:nan|momentum:[0.999444436, 0.473081109, 0.057928382]|saturations:1|safe:True",
+        "T1:captured:0.001938539:0.003198470|T2:captured:0.001780093:0.002892471|T3:captured:0.113540532:0.316038986|T4:captured:0.001701116:0.002775847|T5:not_attempted:nan:nan|T6:captured:0.001667901:0.002732028|T7:not_attempted:nan:nan|momentum:[0.516165079, 0.502196172, 0.076356656]|saturations:3|safe:False",
+        "T1:captured:0.001939370:0.003134259|T2:captured:0.001781047:0.002891812|T3:captured:0.113688553:0.316039226|T4:safe_mode:23.189483047:23.189483047|T5:not_attempted:nan:nan|T6:safe_mode:57.363768194:57.363768194|T7:not_attempted:nan:nan|momentum:[0.999444555, 0.473055305, 0.057970325]|saturations:1|safe:True",
+        "T1:captured:0.001949641:0.003435562|T2:captured:0.001884428:0.003334306|T3:captured:0.113506700:0.316041314|T4:captured:0.002021281:0.003107639|T5:not_attempted:nan:nan|T6:captured:0.001640798:0.003031913|T7:not_attempted:nan:nan|momentum:[0.51603566, 1.0, 0.076261449]|saturations:4|safe:True",
+        "T1:captured:0.001957811:0.003598089|T2:captured:0.001723234:0.003326499|T3:captured:0.113287960:0.316241156|T4:safe_mode:23.110802430:23.110802430|T5:not_attempted:nan:nan|T6:safe_mode:57.363984747:57.363984747|T7:not_attempted:nan:nan|momentum:[0.999444664, 0.473080356, 0.057912426]|saturations:1|safe:True",
+        "T1:captured:0.001979630:0.003395451|T2:captured:0.001782541:0.003104484|T3:captured:0.113703213:0.315957454|T4:captured:0.001882144:0.002770094|T5:not_attempted:nan:nan|T6:captured:0.001620128:0.002993261|T7:not_attempted:nan:nan|momentum:[0.516217935, 0.502194124, 0.076357473]|saturations:3|safe:False",
+        "T1:captured:0.001999981:0.003135153|T2:captured:0.001780457:0.002893081|T3:captured:0.113540369:0.332665608|T4:captured:0.001700216:0.002775153|T5:not_attempted:nan:nan|T6:captured:0.001668302:0.002732282|T7:not_attempted:nan:nan|momentum:[0.992960115, 0.501452607, 0.076166138]|saturations:3|safe:True",
+        "T1:captured:0.002000142:0.003134831|T2:captured:0.001780739:0.002892360|T3:captured:0.107369522:0.316039846|T4:safe_mode:23.031873359:23.031873359|T5:not_attempted:nan:nan|T6:safe_mode:57.363684284:57.363684284|T7:not_attempted:nan:nan|momentum:[0.999444497, 0.473452695, 0.057742912]|saturations:3|safe:True",
+        "T1:captured:0.002000297:0.003134845|T2:captured:0.001779951:0.002892048|T3:captured:0.113540073:0.332665285|T4:captured:0.001700566:0.002721730|T5:not_attempted:nan:nan|T6:captured:0.001667123:0.002731883|T7:not_attempted:nan:nan|momentum:[0.516235165, 1.0, 0.076359503]|saturations:4|safe:True",
+        "T1:captured:0.002000949:0.003197728|T2:safe_mode:28.402894053:28.402894053|T3:safe_mode:13.518611549:13.518611549|T4:safe_mode:27.722540977:27.722540977|T5:not_attempted:nan:nan|T6:safe_mode:37.993467349:37.993467349|T7:not_attempted:nan:nan|momentum:[0.99, 0.371851484, 0.029828696]|saturations:1|safe:True",
+        "T1:captured:0.002059401:0.003316955|T2:captured:0.001841260:0.002916253|T3:captured:0.113552316:0.315811811|T4:safe_mode:23.110530001:23.110530001|T5:not_attempted:nan:nan|T6:safe_mode:57.363887801:57.363887801|T7:not_attempted:nan:nan|momentum:[0.99944431, 0.47309767, 0.057898763]|saturations:1|safe:True",
+        "T1:captured:0.002209494:0.003354257|T2:captured:0.001600952:0.003066884|T3:captured:0.113646636:0.316098191|T4:captured:0.001363951:0.002943333|T5:not_attempted:nan:nan|T6:captured:0.001760936:0.003007797|T7:not_attempted:nan:nan|momentum:[0.992960119, 0.502507684, 0.076239673]|saturations:3|safe:True",
+        "T1:captured:0.002234791:0.003547253|T2:captured:0.001632598:0.003018106|T3:captured:0.113678727:0.315751571|T4:captured:0.001372682:0.003034989|T5:not_attempted:nan:nan|T6:captured:0.004525905:0.004525905|T7:not_attempted:nan:nan|momentum:[1.0, 0.502291971, 0.076275506]|saturations:4|safe:True",
+        "T1:captured:0.002267023:0.003422566|T2:captured:0.002004673:0.003147148|T3:captured:0.113369539:0.315837359|T4:safe_mode:23.111194547:23.111194547|T5:not_attempted:nan:nan|T6:safe_mode:57.363779084:57.363779084|T7:not_attempted:nan:nan|momentum:[0.999444279, 0.473181645, 0.057750873]|saturations:1|safe:True",
+        "T1:captured:0.002311333:0.003195465|T2:safe_mode:30.490859130:30.490859130|T3:safe_mode:14.249955254:14.249955254|T4:safe_mode:24.547333808:24.547333808|T5:not_attempted:nan:nan|T6:safe_mode:38.767263693:38.767263693|T7:not_attempted:nan:nan|momentum:[0.99, 0.37214463, 0.029936963]|saturations:1|safe:True",
+        "T1:captured:0.002392607:0.003463556|T2:captured:0.001690368:0.003320299|T3:captured:0.113666008:0.315854524|T4:captured:0.001364745:0.002935519|T5:not_attempted:nan:nan|T6:captured:0.001379612:0.003010527|T7:not_attempted:nan:nan|momentum:[1.0, 0.502197553, 0.076350776]|saturations:4|safe:True"
+      ]
+    },
+    "lockstep": {
+      "runs": 18,
+      "distinct_signatures": 6,
+      "deterministic": false,
+      "capture_count_min": 1,
+      "capture_count_max": 5,
+      "pointing_error_stdev_deg": 13.970623295500904,
+      "signatures": [
+        "T1:captured:0.001874690:0.003134865|T2:captured:0.001722127:0.002892189|T3:captured:0.107371135:0.316043108|T4:captured:0.001646786:0.002721487|T5:not_attempted:nan:nan|T6:captured:0.001612259:0.002731830|T7:not_attempted:nan:nan|momentum:[0.516197263, 0.502221379, 0.076344013]|saturations:3|safe:False",
+        "T1:captured:0.001874690:0.003134865|T2:captured:0.001722127:0.002892189|T3:captured:0.107371135:0.316043108|T4:captured:0.001646786:0.002721487|T5:not_attempted:nan:nan|T6:captured:0.001612259:0.002731830|T7:not_attempted:nan:nan|momentum:[0.516197263, 1.0, 0.076344013]|saturations:4|safe:True",
+        "T1:captured:0.001874690:0.003134865|T2:captured:0.001722127:0.002892189|T3:captured:0.107371135:0.316043108|T4:captured:0.001646786:0.002721487|T5:not_attempted:nan:nan|T6:captured:0.001612259:0.002731830|T7:not_attempted:nan:nan|momentum:[0.99296019, 0.502221379, 0.076344013]|saturations:3|safe:True",
+        "T1:captured:0.001874690:0.003134865|T2:captured:0.001722127:0.002892189|T3:captured:0.107371135:0.316043108|T4:captured:0.001646786:0.002721487|T5:not_attempted:nan:nan|T6:captured:0.001612259:0.002731830|T7:not_attempted:nan:nan|momentum:[1.0, 0.502221379, 0.076344013]|saturations:4|safe:True",
+        "T1:captured:0.001874690:0.003134865|T2:captured:0.001722127:0.002892189|T3:captured:0.107371135:0.316043108|T4:safe_mode:23.189533181:23.189533181|T5:not_attempted:nan:nan|T6:safe_mode:57.413110013:57.413110013|T7:not_attempted:nan:nan|momentum:[0.999444218, 0.473107477, 0.057865006]|saturations:1|safe:True",
+        "T1:captured:0.001874690:0.003134865|T2:safe_mode:28.428564159:28.428564159|T3:safe_mode:13.583994608:13.583994608|T4:safe_mode:27.775479572:27.775479572|T5:not_attempted:nan:nan|T6:safe_mode:38.051820776:38.051820776|T7:not_attempted:nan:nan|momentum:[0.99, 0.371770766, 0.029872529]|saturations:1|safe:True"
+      ]
+    }
+  },
+  "claim_holds": true,
+  "claim": "each lockstep cell's repeats share one determinism signature (fault replay included)",
+  "determinism_note": "informational; superseded by the per-cell replay check",
+  "lockstep_replay": {
+    "fault seed 0": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0-faulty545p727",
+        "E3-dynamics_aware-lockstep-seed1-faulty545p727",
+        "E3-dynamics_aware-lockstep-seed2-faulty545p727"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    },
+    "fault seed 1": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0-faultx409p827",
+        "E3-dynamics_aware-lockstep-seed1-faultx409p827",
+        "E3-dynamics_aware-lockstep-seed2-faultx409p827"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    },
+    "fault seed 2": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0-faultx65p941",
+        "E3-dynamics_aware-lockstep-seed1-faultx65p941",
+        "E3-dynamics_aware-lockstep-seed2-faultx65p941"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    },
+    "fault seed 3": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0-faultx426p701",
+        "E3-dynamics_aware-lockstep-seed1-faultx426p701",
+        "E3-dynamics_aware-lockstep-seed2-faultx426p701"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    },
+    "fault seed 4": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0-faultx218p375",
+        "E3-dynamics_aware-lockstep-seed1-faultx218p375",
+        "E3-dynamics_aware-lockstep-seed2-faultx218p375"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    },
+    "none": {
+      "runs": [
+        "E3-dynamics_aware-lockstep-seed0",
+        "E3-dynamics_aware-lockstep-seed1",
+        "E3-dynamics_aware-lockstep-seed2"
+      ],
+      "distinct_signatures": 1,
+      "reproduced": true
+    }
+  },
+  "free_run_spread": {
+    "rtf 0.5, fault seed 0": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 4,
+        "max": 4
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 3,
+      "distinct_signatures": 3
+    },
+    "rtf 0.5, fault seed 1": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 3,
+        "max": 3
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 3,
+      "distinct_signatures": 3
+    },
+    "rtf 0.5, fault seed 2": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 1,
+        "max": 1
+      },
+      "captured": {
+        "min": 1,
+        "max": 1
+      },
+      "entered_safe_mode": 3,
+      "distinct_signatures": 3
+    },
+    "rtf 0.5, fault seed 3": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 4,
+        "max": 4
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 3,
+      "distinct_signatures": 3
+    },
+    "rtf 0.5, fault seed 4": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 1,
+        "max": 1
+      },
+      "captured": {
+        "min": 3,
+        "max": 3
+      },
+      "entered_safe_mode": 3,
+      "distinct_signatures": 3
+    },
+    "rtf 0.5, none": {
+      "runs": 3,
+      "saturation_events": {
+        "min": 3,
+        "max": 3
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 0,
+      "distinct_signatures": 3
+    },
+    "rtf 1.0, fault seed 0": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 4,
+        "max": 4
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 5,
+      "distinct_signatures": 5
+    },
+    "rtf 1.0, fault seed 1": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 3,
+        "max": 3
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 5,
+      "distinct_signatures": 5
+    },
+    "rtf 1.0, fault seed 2": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 1,
+        "max": 1
+      },
+      "captured": {
+        "min": 1,
+        "max": 1
+      },
+      "entered_safe_mode": 5,
+      "distinct_signatures": 5
+    },
+    "rtf 1.0, fault seed 3": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 4,
+        "max": 4
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 5,
+      "distinct_signatures": 5
+    },
+    "rtf 1.0, fault seed 4": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 1,
+        "max": 3
+      },
+      "captured": {
+        "min": 3,
+        "max": 3
+      },
+      "entered_safe_mode": 5,
+      "distinct_signatures": 5
+    },
+    "rtf 1.0, none": {
+      "runs": 5,
+      "saturation_events": {
+        "min": 3,
+        "max": 3
+      },
+      "captured": {
+        "min": 5,
+        "max": 5
+      },
+      "entered_safe_mode": 0,
+      "distinct_signatures": 5
+    }
+  }
+}

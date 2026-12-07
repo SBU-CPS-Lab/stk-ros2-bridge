@@ -14,7 +14,7 @@ how to build it.
 | add a backend or capability | [extending backends](bridge/extending_backends.md) |
 | write a MATLAB client | [MATLAB client](matlab/client.md) |
 | use the ADCS twin | [ADCS twin](matlab/adcs_twin.md) |
-| see the ACAV case study | [case study](acav/case_study.md), [scheduler](acav/scheduler.md), [experiment harness](acav/experiment_harness.md), [running campaigns](acav/running_campaigns.md), [analysis](acav/analysis.md) |
+| see the ACAV case study | [case study](acav/case_study.md), [scheduler](acav/scheduler.md), [experiment harness](acav/experiment_harness.md), [running campaigns](acav/running_campaigns.md), [analysis](acav/analysis.md), [reproduction data](../reproducibility/README.md), [run source map](../reproducibility/provenance.md) |
 | contribute | [developer guide](developer_guide.md) |
 
 The bridge documents (`bridge/`) are independent of the case study; the

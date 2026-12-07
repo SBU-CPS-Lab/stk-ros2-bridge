@@ -1,0 +1,179 @@
+{
+  "experiment": "E2",
+  "paired": {
+    "unit": "scenario seed",
+    "direction": "dynamics_aware - kinematic",
+    "n_pairs": 10,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "dropped_incomplete": [],
+    "metrics": {
+      "coverage_rate": {
+        "n_pairs": 10,
+        "differences": [
+          0.0,
+          0.09090909090909094,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.045454545454545525,
+          0.045454545454545525,
+          0.045454545454545414,
+          0.045454545454545525
+        ],
+        "median_difference": 0.022727272727272707,
+        "hodges_lehmann": 0.022727272727272763,
+        "w_plus": 15.0,
+        "w_minus": 0.0,
+        "n_nonzero": 5,
+        "zeros_dropped": 5,
+        "ties": true,
+        "p_exact": 0.0625,
+        "rank_biserial": 1.0,
+        "bootstrap_median_ci": {
+          "seed": 20261017,
+          "resamples": 10000,
+          "level": 0.95,
+          "method": "percentile, pairs resampled with replacement",
+          "lower": 0.0,
+          "upper": 0.045454545454545525
+        },
+        "min_attainable_p": 0.0625,
+        "seeds_without_a_value": [],
+        "p_holm": 0.0625
+      },
+      "capture_rate": {
+        "n_pairs": 10,
+        "differences": [
+          0.18181818181818177,
+          0.2727272727272727,
+          0.18181818181818177,
+          0.18181818181818177,
+          0.18181818181818177,
+          0.16161616161616155,
+          0.2272727272727273,
+          0.2272727272727273,
+          0.21717171717171713,
+          0.2272727272727273
+        ],
+        "median_difference": 0.19949494949494945,
+        "hodges_lehmann": 0.20454545454545453,
+        "w_plus": 55.0,
+        "w_minus": 0.0,
+        "n_nonzero": 10,
+        "zeros_dropped": 0,
+        "ties": true,
+        "p_exact": 0.001953125,
+        "rank_biserial": 1.0,
+        "bootstrap_median_ci": {
+          "seed": 20261017,
+          "resamples": 10000,
+          "level": 0.95,
+          "method": "percentile, pairs resampled with replacement",
+          "lower": 0.18181818181818177,
+          "upper": 0.2272727272727273
+        },
+        "min_attainable_p": 0.001953125,
+        "seeds_without_a_value": [],
+        "p_holm": 0.0078125
+      },
+      "wheel_energy_J": {
+        "n_pairs": 10,
+        "differences": [
+          -0.0012287712061023852,
+          -0.00138905296056328,
+          -0.0007335402675600188,
+          -0.0012380574733684858,
+          -0.004168181568988379,
+          -0.0010628656387577998,
+          -0.00047008003266893125,
+          -0.0023585068881311136,
+          -0.00023073314952044496,
+          -0.0010176455914891209
+        ],
+        "median_difference": -0.0011458184224300925,
+        "hodges_lehmann": -0.0011504615560631428,
+        "w_plus": 0,
+        "w_minus": 55.0,
+        "n_nonzero": 10,
+        "zeros_dropped": 0,
+        "ties": false,
+        "p_exact": 0.001953125,
+        "rank_biserial": -1.0,
+        "bootstrap_median_ci": {
+          "seed": 20261017,
+          "resamples": 10000,
+          "level": 0.95,
+          "method": "percentile, pairs resampled with replacement",
+          "lower": -0.0017982821807497997,
+          "upper": -0.0007335402675600188
+        },
+        "min_attainable_p": 0.001953125,
+        "seeds_without_a_value": [],
+        "p_holm": 0.0078125
+      },
+      "wheel_saturation_events": {
+        "n_pairs": 10,
+        "differences": [
+          -4,
+          -1,
+          -4,
+          -4,
+          -4,
+          -2,
+          0,
+          -7,
+          -5,
+          -2
+        ],
+        "median_difference": -4.0,
+        "hodges_lehmann": -3.0,
+        "w_plus": 0,
+        "w_minus": 45.0,
+        "n_nonzero": 9,
+        "zeros_dropped": 1,
+        "ties": true,
+        "p_exact": 0.00390625,
+        "rank_biserial": -1.0,
+        "bootstrap_median_ci": {
+          "seed": 20261017,
+          "resamples": 10000,
+          "level": 0.95,
+          "method": "percentile, pairs resampled with replacement",
+          "lower": -4.5,
+          "upper": -1.5
+        },
+        "min_attainable_p": 0.00390625,
+        "seeds_without_a_value": [],
+        "p_holm": 0.0078125
+      }
+    },
+    "multiple_testing": "Holm step-down over the 4 metrics tested (p_holm)",
+    "zero_and_tie_handling": "zero differences dropped before ranking (Wilcoxon's method); tied |differences| get average ranks and the exact conditional null distribution over those ranks is used",
+    "not_tested": {
+      "over_promise_gap": "1 - capture_rate; its test is capture_rate's"
+    },
+    "bootstrap": {
+      "seed": 20261017,
+      "resamples": 10000,
+      "method": "percentile, pairs resampled with replacement, median difference"
+    },
+    "min_p_line": "minimum attainable two-sided exact p for n = 10 pairs: 0.00195312"
+  }
+}
+minimum attainable two-sided exact p for n = 10 pairs: 0.00195312
+coverage_rate: n = 10, median difference 0.0227273, Hodges-Lehmann 0.0227273, exact p 0.0625, Holm-adjusted p 0.0625, rank-biserial 1.0, 95% bootstrap CI [0, 0.0454545]; 5 zero difference(s) dropped: minimum attainable two-sided exact p for n = 5 pairs: 0.0625 -- ABOVE 0.05: underpowered, no result can reach p < 0.05
+capture_rate: n = 10, median difference 0.199495, Hodges-Lehmann 0.204545, exact p 0.00195312, Holm-adjusted p 0.0078125, rank-biserial 1.0, 95% bootstrap CI [0.181818, 0.227273]
+wheel_energy_J: n = 10, median difference -0.00114582, Hodges-Lehmann -0.00115046, exact p 0.00195312, Holm-adjusted p 0.0078125, rank-biserial -1.0, 95% bootstrap CI [-0.00179828, -0.00073354]
+wheel_saturation_events: n = 10, median difference -4, Hodges-Lehmann -3, exact p 0.00390625, Holm-adjusted p 0.0078125, rank-biserial -1.0, 95% bootstrap CI [-4.5, -1.5]; 1 zero difference(s) dropped: minimum attainable two-sided exact p for n = 9 pairs: 0.00390625

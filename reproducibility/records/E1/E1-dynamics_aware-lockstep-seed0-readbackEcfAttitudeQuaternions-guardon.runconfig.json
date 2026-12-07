@@ -1,0 +1,11 @@
+{
+  "run_id": "E1-dynamics_aware-lockstep-seed0-readbackEcfAttitudeQuaternions-guardon",
+  "gains": {},
+  "fault": null,
+  "experiment": "E1",
+  "attitude_provider": "ECF Attitude Quaternions",
+  "e1_mismatch": "frame_pairing",
+  "code_version": "db7cfb65cf201043eb67295c72f649b5743a7eec",
+  "execution_mode": "lockstep",
+  "attitude_mismatch_policy": "strict"
+}

@@ -1,0 +1,58 @@
+{
+  "experiment": "E2",
+  "records": 2,
+  "unreportable": [],
+  "unreportable_reasons": {},
+  "code_versions": {
+    "versions": {
+      "91f36b9d964512fa9c88568fe01bcdf790096005": [
+        "E2-dynamics_aware-lockstep",
+        "E2-kinematic-lockstep"
+      ]
+    },
+    "attributable": true
+  },
+  "schedulers": {
+    "dynamics_aware": {
+      "runs": 1,
+      "capture_rate": 1.0,
+      "coverage_rate": 0.7142857142857143,
+      "over_promise_gap": 0.0,
+      "attempted": 5.0,
+      "captured": 5.0,
+      "outcomes": {
+        "captured": 5,
+        "not_settled": 0,
+        "no_access": 0,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 2,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "kinematic": {
+      "runs": 1,
+      "capture_rate": 0.7142857142857143,
+      "coverage_rate": 0.7142857142857143,
+      "over_promise_gap": 0.2857142857142857,
+      "attempted": 7.0,
+      "captured": 5.0,
+      "outcomes": {
+        "captured": 5,
+        "not_settled": 2,
+        "no_access": 0,
+        "no_access_and_not_settled": 0,
+        "not_attempted": 0,
+        "safe_mode": 0,
+        "no_telemetry": 0,
+        "no_access_answer": 0,
+        "access_unverified": 0
+      }
+    },
+    "coverage_difference": 0.0
+  },
+  "claim_holds": true,
+  "claim": "both schedulers ran over the same target set"
+}
